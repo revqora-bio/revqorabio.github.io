@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://revqora-bio.github.io/revqora.github.io/">
+  <title>REVQORA BIO has moved</title>
+  <style>
+    body { margin: 0; padding: 12vh 6vw; background: #081827; color: white; font: 1.1rem/1.6 system-ui, sans-serif; }
+    main { max-width: 36rem; margin: auto; }
+    h1 { font-size: clamp(1.5rem, 5vw, 2rem); }
+    a { color: #2dd4bf; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>REVQORA BIO has moved</h1>
+    <p>If you are not redirected, <a href="https://revqora-bio.github.io/revqora.github.io/">open the REVQORA BIO homepage</a>.</p>
+  </main>
+  <script>
+    const legacy = '/revqorabio.github.io';
+    const primary = 'https://revqora-bio.github.io/revqora.github.io/';
+    const { pathname, search, hash } = location;
+    if (pathname === legacy || pathname.startsWith(legacy + '/')) {
+      const rest = pathname.slice(legacy.length + 1);
+      location.replace(primary + rest + search + hash);
+    }
+  </script>
+</body>
+</html>
